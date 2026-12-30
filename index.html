@@ -337,6 +337,26 @@
     color:var(--muted-light);
     max-width:56ch;
   }
+  .programa-video{
+    grid-column:2;
+    margin-top:0.4rem;
+    width:100%;
+    max-width:560px;
+    aspect-ratio:16/9;
+    background:#000;
+    border:1px solid rgba(243,238,226,0.18);
+    border-radius:4px;
+    overflow:hidden;
+  }
+  .programa-video iframe{
+    display:block;
+    width:100%;
+    height:100%;
+    border:0;
+  }
+  @media (max-width:700px){
+    .programa-video{grid-column:1;margin-top:0.8rem;}
+  }
 
   /* ---------- trajetória / bio ---------- */
   .bio-list{
@@ -564,18 +584,30 @@
       <div class="programa-item">
         <h3>Forró & Regional</h3>
         <p>Clássicos como "Asa Branca" ganham arranjos autorais, com toda a raiz musical do Sul de Minas.</p>
+        <div class="programa-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/tVw5LW-dR8E?rel=0&start=32" title="Forró & Regional — Danilo Mendes" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
       </div>
       <div class="programa-item">
         <h3>MPB & Bossa</h3>
         <p>Releituras elegantes dos grandes nomes da música popular brasileira, com o acordeon como protagonista.</p>
+        <div class="programa-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/ArhCmwU1Pak?rel=0" title="MPB & Bossa — Danilo Mendes" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
       </div>
       <div class="programa-item">
-        <h3>Samba & Sertanejo de raiz</h3>
-        <p>Modas de viola e sambas atemporais, reinterpretados com identidade própria e emoção de sobra.</p>
+        <h3>Clássicos do Sertanejo de raiz</h3>
+        <p>Modas de viola e clássicos atemporais do sertanejo, reinterpretados com identidade própria e emoção de sobra.</p>
+        <div class="programa-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/2uCtDQlfht4?rel=0" title="Clássicos do Sertanejo de raiz — Danilo Mendes" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
       </div>
       <div class="programa-item">
         <h3>Clássicos internacionais</h3>
         <p>Grandes sucessos internacionais e composições instrumentais, explorando as possibilidades sonoras do acordeon.</p>
+        <div class="programa-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/I3RRwWnNw8w?rel=0" title="Clássicos internacionais — Danilo Mendes" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
       </div>
     </div>
     <p class="lede reveal" style="margin-top:2.6rem;">Cada música é escolhida com sensibilidade, respeitando o clima do evento e o perfil do público — o resultado é uma apresentação versátil, marcante e inesquecível.</p>
@@ -698,7 +730,6 @@
     </div>
     <div class="contact-card reveal">
       <div class="line"><b>WhatsApp</b><a href="https://wa.me/5535999012483" target="_blank" rel="noopener">35 99901-2483</a></div>
-      <div class="line"><b>WhatsApp</b><a href="https://wa.me/5535988247323" target="_blank" rel="noopener">35 98824-7323</a></div>
       <div class="line"><b>E-mail</b><a href="mailto:danilomendessanfoneiro@gmail.com">danilomendessanfoneiro@gmail.com</a></div>
       <div class="line"><b>Instagram</b><a href="https://www.instagram.com/danilosanfoneiroo" target="_blank" rel="noopener">@danilosanfoneiroo</a></div>
       <div class="line"><b>YouTube</b><a href="https://www.youtube.com/@danilosanfoneiroo" target="_blank" rel="noopener">@danilosanfoneiroo</a></div>
